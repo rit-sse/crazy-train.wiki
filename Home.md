@@ -3,7 +3,7 @@ Welcome to the crazy-train wiki!
 Hopefully this documentation is comprehensive enough so that when I (Kristen) leave, I won't get random messages about how to website. 
 
 ## Website Repos
-There are 10 repos that make up our website. You will find basic development documentation in their READMEs but for the real deal, visit the page in this wiki.
+There are 10 repos and counting that make up our website. You will find basic development documentation in their READMEs but for the real deal, visit the page in this wiki.
 
 * crazy-train: [repo][1] | [wiki](crazy-train)
 * crazy-train-posts: [repo][2] | [wiki](crazy-train-posts)
