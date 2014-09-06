@@ -14,6 +14,21 @@ There are 10 repos and counting that make up our website. You will find basic de
 * scoreboard: [repo][9] | [wiki](scoreboard)
 * wtf: [repo][10] | [wiki](wtf)
 
+
+## How to be Keeper of the Website
+
+### Permissions
+1. Have sudo access to both web and webtest.
+2. Be in the website group
+3. Be in the rvm group
+
+### Github
+1. Be on the wtf team
+
+### Knowledge
+1. Read this wiki
+2. Know how all the technologies work (Sinatra, Padrino, Rails, Jekyll, Angular, and Nginx are the big ones)
+
 [1]: /rit-sse/crazy-train
 [2]: /rit-sse/crazy-train-posts
 [3]: /rit-sse/crazy-train-pages
