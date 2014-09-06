@@ -8,7 +8,7 @@ There are 10 repos and counting that make up our website. You will find basic de
 * crazy-train-pages: [repo][3]
 * meeting-minutes: [repo][4]
 * governing-docs: [repo][11]
-* QDB: [repo][5] | [wiki](qdb) (will soon be replaced with [QDB-2.0][6]
+* QDB: [repo][5] | [wiki](qdb) (will soon be replaced with [QDB-2.0][6])
 * nginx-conf: [repo][7] | [wiki](nginx-conf) (private repo)
 * pinocchio: [repo][8] | [wiki](pinocchio)
 * scoreboard: [repo][9] | [wiki](scoreboard)
