@@ -11,3 +11,11 @@ Site auto deploy is our deploy server. It is probably the Jankiest part of our w
 6. Build site to a temp
 7. If the site successfully builds, copy it over the deploy directory. If not email the person who pushed broken code telling them that they pushed broken code.
 8. Checkout all the governing docs
+
+## Deploying
+1. SSH into the server (web or webtest)
+2. `cd /deploy`
+3. `git pull`
+4. `bundle`
+5. `rake server:stop`
+6. `rake server:start`
