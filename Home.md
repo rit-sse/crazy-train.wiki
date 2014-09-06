@@ -6,7 +6,7 @@ Hopefully this documentation is comprehensive enough so that when I (Kristen) le
 There are 11 repos that make up our website. You will find basic development documentation in their READMEs but for the real deal, visit the page in this wiki.
 
 * crazy-train [Github][1]|[Wiki](/crazy-train)
-[1]: https://github.com/rit-sse/crazy-train
+[1]: /rit-sse/crazy-train
 [2]: https://github.com/rit-sse/crazy-train-posts
 [3]: https://github.com/rit-sse/crazy-train-pages
 [4]: https://github.com/rit-sse/meeting-minutes
