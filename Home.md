@@ -1,7 +1,7 @@
 Hopefully this documentation is comprehensive enough so that when I (Kristen) leave, I won't get random messages about how to website.
 
 ## Website Repos
-There are 10 repos and counting that make up our website. You will find basic development documentation in their READMEs but for the real deal, visit the page in this wiki.
+There are 10 repos and counting that make up our website. You will find basic development documentation in their READMEs, but for the real deal, visit the page in this wiki.
 
 * crazy-train: [repo][1] | [wiki](crazy-train)
 * crazy-train-posts: [repo][2]
@@ -18,7 +18,7 @@ There are 10 repos and counting that make up our website. You will find basic de
 ## How to be Keeper of the Website
 
 ### Permissions
-1. Have sudo access to both web and webtest.
+1. Have sudo access to both web and webtest
 2. Be in the website group
 3. Be in the rvm group
 
